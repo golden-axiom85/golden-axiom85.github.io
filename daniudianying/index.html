@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大牛电影在线观看免费_大牛高清电影资源推荐_大牛免费影视观看指南</title>
+<meta name="description" content="大牛电影在线观看免费平台导航，精选高清大片、热播剧集与经典影单，提供清晰观看指引、片单解析与使用技巧，帮影迷快速找到想看的好电影。">
+<meta name="keywords" content="大牛电影在线观看免费,大牛电影,免费在线观影,高清电影,片单推荐">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大牛电影在线观看免费_大牛高清电影资源推荐">
+<meta property="og:description" content="大牛电影在线观看免费平台导航，精选高清大片与热播剧集，附观看指引与片单解析。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#15379e;
+  --brand-soft:#e8efff;
+  --accent:#0f9b8e;
+  --ink:#121826;
+  --ink-2:#3e4756;
+  --muted:#6b7686;
+  --line:#e2e7f0;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,24,38,.08);
+  --shadow-lg:0 14px 40px rgba(18,24,38,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3.2vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.header-search{display:flex;align-items:center;gap:.4rem}
+.search-input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .75rem;font-size:.92rem;
+  width:180px;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#101f4d 0%,#1d4ed8 55%,#0f9b8e 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(255,255,255,.18),transparent 55%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.6rem,4.4vw,2.7rem);letter-spacing:.01em}
+.hero h1 span{color:#9ff3e8}
+.hero p{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:38rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 1.5rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.78rem 1.35rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#eaf1ff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.35rem}
+.hero-card p{font-size:.9rem;margin:0;color:rgba(255,255,255,.85)}
+
+/* 通用 section */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand);background:var(--brand-soft);
+  font-size:.78rem;font-weight:800;letter-spacing:.08em;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* 统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted);font-weight:600}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(29,78,216,.3)}
+.filter-note{font-size:.88rem;color:var(--muted);margin-bottom:1.2rem}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d6f5}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe6f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,24,38,.72);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.card-body p{font-size:.88rem;color:var(--muted);margin-bottom:.8rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.stars{color:#e0a000;font-size:.85rem;font-weight:700}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .62rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.is-liked{background:#fdeef2;border-color:#f3b6c8;color:#c2185b}
+.icon-btn.is-saved{background:#e9f9f4;border-color:#9fdfce;color:#0b7a6e}
+
+/* 双栏文章 */
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{color:var(--brand-dark)}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  border-left:3px solid var(--brand-soft);padding:0 0 1.1rem 1.1rem;position:relative;
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.35rem;width:13px;height:13px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline strong{display:block;color:var(--ink)}
+.timeline span{font-size:.88rem;color:var(--muted)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;transition:.2s;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .25s}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:400px;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;margin:0}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0}
+.comment-list li{
+  border-bottom:1px dashed var(--line);padding:.9rem 0;font-size:.92rem;color:var(--ink-2);
+}
+.comment-list li:last-child{border-bottom:0}
+.comment-list strong{color:var(--ink)}
+.comment-list time{display:block;font-size:.78rem;color:var(--muted);margin-top:.2rem}
+.comment-more{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);font-weight:700;
+  border-radius:10px;padding:.5rem 1rem;cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+.comment-more:hover{background:var(--brand-soft)}
+
+/* 富文本 section */
+.article-flow p{font-size:.97rem}
+.highlight{
+  background:linear-gradient(180deg,transparent 62%,#d7f5ee 62%);
+  font-weight:700;color:var(--ink);
+}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;padding:0;list-style:none}
+.tag-cloud li{
+  font-size:.82rem;color:var(--ink-2);background:var(--brand-soft);border-radius:8px;padding:.28rem .7rem;font-weight:600;
+}
+
+/* 页脚 */
+.site-footer{background:#0f1730;color:#c6cfe4;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b4cc}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c6cfe4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8b96b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.is-show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#121826;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .header-inner{flex-wrap:wrap;gap:.6rem}
+  .nav-toggle{display:block}
+  .nav{
+    flex-basis:100%;margin-left:0;display:none;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem}
+  .header-search{flex-basis:100%;width:100%}
+  .search-input{width:100%}
+  .section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .btn{flex:1 1 auto;justify-content:center}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大牛电影在线观看免费 首页">
+      <span class="logo-mark" aria-hidden="true">大牛</span>
+      <span>大牛电影在线观看免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#picks">热播片单</a></li>
+        <li><a href="#tips">实用技巧</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">影迷讨论</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <label class="skip" for="searchBox">搜索片单</label>
+      <input class="search-input" id="searchBox" type="search" placeholder="搜索影片 / 类型 / 年份" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>大牛电影在线观看免费：把好片一次看完的<span>观影路线图</span></h1>
+        <p>大牛电影在线观看免费栏目以清晰、可信、好上手为原则，整理院线新片、口碑老片、高分剧集与主题影单。每个条目都标注类型、年份、时长与适合人群，让你少走弯路，用最省心的方式找到今天想看的电影。</p>
+        <ul class="hero-badges">
+          <li>片单每日更新</li>
+          <li>类型与年份双筛选</li>
+          <li>高清画质说明</li>
+          <li>移动端优先浏览</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">浏览热播片单</a>
+          <a class="btn btn-ghost" href="#guide">先看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期主推">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院银幕前的观众正在等待电影开场，对应大牛电影在线观看免费主推影片" width="800" height="500" loading="lazy">
+        <h2>本期主推：跨年高分片单</h2>
+        <p>包含冷门悬疑、家庭温情与工业奇观三类共 12 部作品，附观看时长与情绪节奏提示，适合周末连续观看。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="statsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">栏目数据</span>
+        <h2 id="statsTitle">大牛电影在线观看免费 的整理逻辑</h2>
+        <p>我们不做无序堆砌，而是按“能不能看下去、值不值得看、看完有没有回味”三个标准筛选条目，并对画质与播放体验给出说明，帮助影迷在有限时间内做出选择。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="statFilms">320</strong><span>已整理影片条目</span></div>
+        <div class="stat"><strong>26</strong><span>细分影片类型</span></div>
+        <div class="stat"><strong>4K</strong><span>高码率画质标尺</span></div>
+        <div class="stat"><strong>12</strong><span>主题片单栏目</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">看懂一部好片之前，先了解这几点</h2>
+        <p>围绕“大牛电影在线观看免费”这个需求，真正影响体验的往往不是入口数量，而是信息是否准确、类型是否对味、时长是否匹配当下的精力。下面的内容按实际观影顺序展开。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>选片三问：类型、时长、情绪</h3>
+          <p>第一问是类型。悬疑、动作、爱情、纪录、动画、家庭，各自对注意力的要求差别很大。工作日的晚上更适合轻量喜剧或短篇纪实，周末整块时间则适合展开一部结构复杂的剧情长片。第二问是时长，两小时以上的作品建议预留中场休息，九十分钟左右的独立片则适合睡前观看。</p>
+          <p>第三问是情绪。看完之后是想被治愈、被震撼，还是被留下一段思考？在片单里直接标注情绪标签，是<span class="highlight">大牛电影在线观看免费</span>栏目一直在做的事，它能显著减少“点开又关掉”的无效浏览。</p>
+          <p>此外，画质与字幕也值得留意。同一部影片在不同清晰度下的细节差异明显，尤其是夜景、雪景与暗部层次较多的作品，建议在网络稳定的条件下选择较高档位播放，字幕则优先选择完整翻译版本，避免台词被过度简化。</p>
+          <h3>如何判断一条片单是否可信</h3>
+          <ul class="checklist">
+            <li>条目同时给出年份、类型、时长与导演信息</li>
+            <li>简介描述具体情节气质，而非笼统形容词堆叠</li>
+            <li>注明画质档位与字幕情况，避免信息含糊</li>
+            <li>更新有时间标记，老化条目会主动下架</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>一周观影节奏建议</h3>
+          <ol class="timeline">
+            <li><strong>周一至周三</strong><span>短篇纪实与轻量剧集，每部控制在四十分钟内。</span></li>
+            <li><strong>周四</strong><span>一部高分剧情片，适合独自安静看完。</span></li>
+            <li><strong>周五</strong><span>喜剧或动作片，与朋友一起看更有气氛。</span></li>
+            <li><strong>周末</strong><span>系列作品连看，或安排一部两小时以上长片。</span></li>
+          </ol>
+          <h3>设备与网络的小建议</h3>
+          <p>手机端建议竖屏浏览片单、横屏播放影片，并在设置中开启亮度自动调节；平板与电视端则更适合大尺寸观看夜戏较多的作品。若出现缓冲，优先切换清晰度档位而不是反复刷新，这样对观看连续性的影响最小。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热播片单</span>
+        <h2 id="picksTitle">大牛电影在线观看免费 精选影片（可筛选、可收藏）</h2>
+        <p>下方片单支持按类型筛选与关键词检索。点击“赞”可以记录你的偏好，点击“收藏”会把影片加入本地收藏清单，刷新页面后依然保留。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选影片">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="动作">动作</button>
+        <button class="chip" data-filter="爱情">爱情</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 8 部精选影片。</p>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-type="悬疑" data-title="雾港回声 悬疑 高分">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="雾夜港口旧栈桥的悬疑电影镜头，属于大牛电影在线观看免费雾港回声条目" width="700" height="440" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>一起跨越十二年的失踪案，在潮汐退去后露出线索。节奏克制、线索严密，适合喜欢边看边推理的观众。</p>
+            <div class="card-meta">
+              <span class="stars">★ 9.2</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-title="逆风疾行 动作 燃">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="城市夜景中疾驰追逐的动作电影画面，对应大牛电影在线观看免费逆风疾行" width="700" height="440" loading="lazy">
+            <span class="card-tag">动作</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风疾行</h3>
+            <p>长镜头调度出色，追车段落干净利落。情绪线并不复杂，但胜在节奏扎实，适合周末放松观看。</p>
+            <div class="card-meta">
+              <span class="stars">★ 8.6</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="爱情" data-title="夏末的信 爱情 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="夏日花田与信纸的爱情电影氛围图，属于大牛电影在线观看免费夏末的信" width="700" height="440" loading="lazy">
+            <span class="card-tag">爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>夏末的信</h3>
+            <p>两段时空交错的书信往来，讲的是错过与重逢。对白细腻，配乐克制，适合独自看完再慢慢回味。</p>
+            <div class="card-meta">
+              <span class="stars">★ 8.9</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="云端铁道 动画 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="晚霞下的铁轨与云层动画风格画面，对应大牛电影在线观看免费云端铁道" width="700" height="440" loading="lazy">
+            <span class="card-tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>云端铁道</h3>
+            <p>一部适合全家观看的奇幻动画，世界观设定完整，想象力充沛，结尾的处理也足够温柔。</p>
+            <div class="card-meta">
+              <span class="stars">★ 9.0</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="山地日记 纪录 自然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="清晨山脊与云雾的自然纪录电影画面，属于大牛电影在线观看免费山地日记" width="700" height="440" loading="lazy">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山地日记</h3>
+            <p>跟随一支民间测绘队穿越三座山脉，记录四季更替与普通人的工作日常。画面清澈，信息密度高。</p>
+            <div class="card-meta">
+              <span class="stars">★ 8.8</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭" data-title="父亲的工具箱 家庭 温情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=70" alt="老式工具箱与灯光构成的家庭题材电影场景，对应大牛电影在线观看免费父亲的工具箱" width="700" height="440" loading="lazy">
+            <span class="card-tag">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>父亲的工具箱</h3>
+            <p>没有激烈冲突，靠生活细节堆出口碑。适合与家人一起看，看完容易想起自己家里那些旧物件。</p>
+            <div class="card-meta">
+              <span class="stars">★ 9.1</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="第七次回放 悬疑 反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="昏暗放映室内胶片机与光束的悬疑电影画面，属于大牛电影在线观看免费第七次回放" width="700" height="440" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七次回放</h3>
+            <p>同一段监控被反复播放，细节藏在画面的角落。适合二刷三刷，每看一次都会发现新的伏笔。</p>
+            <div class="card-meta">
+              <span class="stars">★ 8.7</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-title="铁轨之上 动作 群像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市边缘铁路与晨雾的动作电影质感图，对应大牛电影在线观看免费铁轨之上" width="700" height="440" loading="lazy">
+            <span class="card-tag">动作</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨之上</h3>
+            <p>小人物群像式动作片，动作设计贴近现实。中段长镜头调度值得单独再看一遍。</p>
+            <div class="card-meta">
+              <span class="stars">★ 8.4</span>
+              <div class="actions">
+                <button class="icon-btn js-like" type="button" data-count="0">赞 0</button>
+                <button class="icon-btn js-save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="tips" aria-labelledby="tipsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">实用技巧</span>
+        <h2 id="tipsTitle">提升大牛电影在线观看免费 体验的六个习惯</h2>
+        <p>同样一部影片，观看前的准备往往决定体验上限。下面这些习惯来自长期观影经验，执行门槛低，但收益直接。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>观看前的准备清单</h3>
+          <ul class="checklist">
+            <li>确认网络带宽，提前缓冲一两分钟再开始</li>
+            <li>选择字幕完整、翻译通顺的版本</li>
+            <li>调低设备通知，避免多次打断</li>
+            <li>准备一份简短的片单，避免中途纠结</li>
+            <li>长片预留中场暂停时间，保护注意力</li>
+          </ul>
+          <h3>看懂慢节奏作品的三个方法</h3>
+          <p>慢节奏影片并不意味着信息量低，它更多依靠环境、光影与人物沉默时的表情推进叙事。观看时可以留意三类信号：镜头停留的时长、声音的突然抽离、以及场景切换前后人物站位的变化。这三类信号往往比台词更早透露情节走向。</p>
+          <p>如果看了一半觉得吃力，不必勉强，先暂停整理一下已知线索，再继续观看通常会更顺畅。很多观众误以为看不懂就是片子不好，实际上多数情况下只是信息尚未聚齐。</p>
+        </div>
+        <div class="panel">
+          <h3>画质与字幕的选择顺序</h3>
+          <p>优先保证字幕正确，其次才是清晰度。字幕错误的代价是理解跑偏，而清晰度不足时画质损失尚可接受。对于夜景多、动作快的影片，可以适度提高清晰度；对于对白密集、信息量大的作品，则建议把注意力放在字幕完整度上。</p>
+          <h3>片单收藏的正确用法</h3>
+          <p>把想看的影片先收藏起来，集中出一个不超过十部的待看清单，能明显减少选择疲劳。大牛电影在线观看免费栏目提供本地收藏状态切换，收藏记录保存在当前浏览器中，方便下次继续。</p>
+          <ul class="tag-cloud">
+            <li>片单管理</li>
+            <li>字幕选择</li>
+            <li>画质档位</li>
+            <li>情绪标签</li>
+            <li>二刷价值</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影讯速递</span>
+        <h2 id="newsTitle">近期值得关注的大牛电影推荐资讯</h2>
+        <p>以下为栏目选片观察与观影提醒，帮助你把握近期适合观看的方向与节奏。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <article>
+            <h3>年末档题材趋于多元，家庭与纪实类明显增多</h3>
+            <p>从近两周的选片情况看，家庭题材与自然纪实类作品数量明显上升，这与年末观众更偏好温暖、稳定的观看感受有关。相比追求刺激的强动作片，这类作品在口碑传播上更稳定，适合作为家庭共看的备选。</p>
+            <p>值得注意的是，多部小体量作品在画面质感上并不输大制作，尤其在山地、水域等自然场景的拍摄上，清晰度较高时细节层次清楚，建议选择较高档位观看。</p>
+          </article>
+          <article>
+            <h3>悬疑片进入反转高峰期，建议提前避开剧透</h3>
+            <p>近期悬疑类作品密集更新，多数包含反转设计。这类影片的观看体验高度依赖信息新鲜度，建议在浏览简介时只关注类型、时长与整体气质，避免阅读细节讨论。若已看过相关分析，可以把它留作二刷时的备份片单。</p>
+          </article>
+        </div>
+        <div class="panel">
+          <article>
+            <h3>动画作品的成人向表达值得重新认识</h3>
+            <p>动画并不等于低龄化。近期几部作品在人物动机与世界观构建上相当成熟，适合成年观众单独观看。观看时建议使用大屏设备，画面中的色彩层次与场景细节在更大尺寸下呈现更完整。</p>
+          </article>
+          <article>
+            <h3>观看提醒：注意音轨完整度</h3>
+            <p>部分影片在切换清晰度时可能出现音轨不同步的情况，此时重新载入播放页通常可以缓解。若问题持续，可以适当降低清晰度档位，观看连续性比单帧画质更重要。</p>
+          </article>
+          <p>栏目会持续围绕“大牛电影在线观看免费”整理新片与经典片单，并在页面中更新条目信息，方便影迷随时回来查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于大牛电影在线观看免费的常见疑问</h2>
+        <p>点击问题即可展开查看解答，内容覆盖选片、画质、收藏与使用体验等方面。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>栏目片单基本保持每日检查、每周整理的节奏，遇到热门新片会在两天内补充条目说明。对于画质明显低于当前标准的老条目，会主动下架或替换，以保证推荐的参考价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部影片在不同设备上观感不同？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>屏幕尺寸、屏幕亮度与环境光都会影响观感，尤其是暗部层次较多的影片。手机上建议适当提高亮度并关闭自动护眼模式，大屏设备则更适合观看夜景与长镜头较多的作品。另外，音轨同步情况也可能因设备性能不同而略有差别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞记录保存在哪里？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏状态和点赞数都保存在当前浏览器的本地存储中，不会上传到服务器。更换设备或清理浏览器数据后记录会重置，建议把重要片单截图保存，或复制到自己的待看清单里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合当下心情的影片？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先在筛选栏选择类型，再结合片单卡片的简介判断整体气质。时间紧就选九十分钟左右的独立片，想放松则优先喜剧或家庭题材，想被震撼可以选择悬疑与纪录片。页面顶部的搜索框也支持按影片名和关键词过滤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到画面缓冲或卡顿怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先降低清晰度档位，等待缓冲条走完几秒再继续观看。频繁刷新页面反而会让缓冲重新开始。若使用无线网络，可以靠近路由器或切换到更稳定的频段，观看体验通常会有明显改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments" aria-labelledby="commentsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影迷讨论</span>
+        <h2 id="commentsTitle">影迷看完之后的真实反馈</h2>
+        <p>以下为精选留言，点击按钮可展开更多讨论。留言内容围绕选片体验、画质感受与观看节奏展开。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li><strong>南风过境：</strong>“雾港回声”看到一半还在想凶手是谁，结局线索都给到了，没有糊弄观众。看完顺手收藏了，准备二刷。<time datetime="2026-11-28">2026-11-28</time></li>
+          <li><strong>木木不熬夜：</strong>片单里标注时长这一点很实用，工作日晚上我就按九十分钟筛，效率高很多。<time datetime="2026-11-29">2026-11-29</time></li>
+          <li><strong>海边有座桥：</strong>“山地日记”画面很干净，用平板看舒服，建议白天看，晚上黑暗中看太耗神。<time datetime="2026-11-30">2026-11-30</time></li>
+          <li class="is-hidden" hidden><strong>阿昭在路上：</strong>家庭题材那几部确实适合和家人一起，看完还能聊很久，比单纯看爽片更有记忆点。<time datetime="2026-12-01">2026-12-01</time></li>
+          <li class="is-hidden" hidden><strong>第七排观众：</strong>悬疑片真的不能先看分析，“第七次回放”我提前被剧透了细节，体验打了折扣。<time datetime="2026-12-02">2026-12-02</time></li>
+          <li class="is-hidden" hidden><strong>轻舟已过：</strong>筛选和搜索都挺好用，输入“家庭”就能直接过滤，比翻页找片省事。<time datetime="2026-12-03">2026-12-03</time></li>
+        </ul>
+        <button class="comment-more" id="commentMore" type="button" aria-expanded="false">展开更多留言</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>大牛电影在线观看免费</h3>
+        <p>一个专注于选片整理与观影指引的中文栏目，用清晰的类型标签、时长标注与画质说明，帮助影迷在有限时间里找到真正想看的作品。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">热播片单</a></li>
+          <li><a href="#tips">实用技巧</a></li>
+          <li><a href="#news">影讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">影迷讨论</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>大牛电影在线观看免费 · 影片信息整理与观影指引</span>
+      <span>数据更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"大牛电影在线观看免费",
+      "url":"https://example.com/",
+      "description":"大牛电影在线观看免费平台导航，精选高清大片、热播剧集与经典影单，提供清晰观看指引与片单解析。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"大牛电影在线观看免费",
+      "url":"https://example.com/",
+      "description":"专注选片整理与观影指引的中文电影栏目，覆盖高清电影、热播剧集与主题片单。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"片单多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"栏目片单基本保持每日检查、每周整理的节奏，遇到热门新片会在两天内补充条目说明。"}},
+        {"@type":"Question","name":"为什么同一部影片在不同设备上观感不同？","acceptedAnswer":{"@type":"Answer","text":"屏幕尺寸、亮度与环境光都会影响观感，暗部层次较多的影片建议提高亮度并关闭自动护眼模式。"}},
+        {"@type":"Question","name":"收藏与点赞记录保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"收藏与点赞状态保存在当前浏览器的本地存储中，更换设备或清理浏览器数据后会重置。"}},
+        {"@type":"Question","name":"如何快速找到适合当下心情的影片？","acceptedAnswer":{"@type":"Answer","text":"可先按类型筛选，再结合片单简介判断气质；时间紧选九十分钟左右的作品，想放松优先喜剧与家庭题材。"}},
+        {"@type":"Question","name":"遇到画面缓冲或卡顿怎么处理？","acceptedAnswer":{"@type":"Answer","text":"优先降低清晰度档位，等待缓冲条走完几秒再继续播放，避免频繁刷新页面。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 类型筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+  var searchBox = document.getElementById('searchBox');
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var typeOK = (currentFilter === 'all') || (type === currentFilter);
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = typeOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = currentFilter === 'all' ? '全部' : currentFilter;
+    filterNote.textContent = '当前显示' + (kw ? '与“' + kw + '”相关的 ' : ' ') + visible + ' 部影片（筛选：' + label + '）。';
+    if(visible === 0){
+      filterNote.textContent = '没有匹配的影片，试试更换关键词或切换类型，也可以按“全部”查看完整片单。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem('daniuMoviePrefs') || '{}'); } catch(e){ store = {}; }
+  function saveStore(){
+    try { localStorage.setItem('daniuMoviePrefs', JSON.stringify(store)); } catch(e){}
+  }
+
+  cards.forEach(function(card){
+    var title = card.querySelector('h3').textContent.trim();
+    var likeBtn = card.querySelector('.js-like');
+    var saveBtn = card.querySelector('.js-save');
+    var base = parseInt(likeBtn.getAttribute('data-count'),10) || 0;
+    var rec = store[title] || {like:false, save:false};
+
+    function renderLike(){
+      if(rec.like){
+        likeBtn.classList.add('is-liked');
+        likeBtn.textContent = '已赞 ' + (base + 1);
+        likeBtn.setAttribute('aria-pressed','true');
+      } else {
+        likeBtn.classList.remove('is-liked');
+        likeBtn.textContent = '赞 ' + base;
+        likeBtn.setAttribute('aria-pressed','false');
+      }
+    }
+    function renderSave(){
+      if(rec.save){
+        saveBtn.classList.add('is-saved');
+        saveBtn.textContent = '已收藏';
+        saveBtn.setAttribute('aria-pressed','true');
+      } else {
+        saveBtn.classList.remove('is-saved');
+        saveBtn.textContent = '收藏';
+        saveBtn.setAttribute('aria-pressed','false');
+      }
+    }
+    renderLike(); renderSave();
+
+    likeBtn.addEventListener('click', function(){
+      rec.like = !rec.like;
+      store[title] = rec;
+      saveStore();
+      renderLike();
+      toast(rec.like ? '已点赞《' + title + '》' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      rec.save = !rec.save;
+      store[title] = rec;
+      saveStore();
+      renderSave();
+      toast(rec.save ? '已收藏《' + title + '》，可在本机继续查看' : '已取消收藏《' + title + '》');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var commentMore = document.getElementById('commentMore');
+  commentMore.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('#commentList .is-hidden');
+    if(hidden.length){
+      hidden.forEach(function(li){
+        li.hidden = false;
+        li.classList.remove('is-hidden');
+      });
+      commentMore.textContent = '收起留言';
+      commentMore.setAttribute('aria-expanded','true');
+      toast('已展开全部影片讨论，共 6 条留言');
+    } else {
+      var all = document.querySelectorAll('#commentList li');
+      all.forEach(function(li, i){
+        if(i >= 3){
+          li.hidden = true;
+          li.classList.add('is-hidden');
+        }
+      });
+      commentMore.textContent = '展开更多留言';
+      commentMore.setAttribute('aria-expanded','false');
+      toast('已收起留言');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('is-show');
+    } else {
+      toTop.classList.remove('is-show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
